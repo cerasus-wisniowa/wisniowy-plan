@@ -17,7 +17,7 @@
 		"@dudek26/node-ferie": "^1.0.0",
 		"@react-router/node": "^7.8.1",
 		"@restart/ui": "^1.9.4",
-		"@tailwindcss/vite": "^4.1.8",
+		"@tailwindcss/vite": "^4.3.5",
 		"dotenv": "^17.2.1",
 		"isbot": "^5",
 		"js-yaml": "^4.1.0",
